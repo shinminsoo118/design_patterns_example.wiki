@@ -67,17 +67,6 @@ public class Sword implements Weapon{
 }
 ```
 ```java
-public class Knife implements Weapon{
-
-	@Override
-	public void attack() {
-		// TODO Auto-generated method stub
-		System.out.println("칼 공격");
-	}
-
-}
-```
-```java
 public class Axe implements Weapon {
 
 	@Override
