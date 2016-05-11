@@ -28,3 +28,19 @@ public interface DisplayElement{
 }
 
 ```
+```java
+import java.util.*;
+
+public class Weatherdata implements Subject{
+    private ArrayList observers;
+
+    public WeatherData(){
+        observers = new ArrayList();
+    }
+
+    
+}
+
+
+
+```
