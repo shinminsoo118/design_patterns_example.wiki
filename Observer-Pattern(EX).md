@@ -88,3 +88,23 @@ public class CapCall implements AlarmListener{
 }
 
 ```
+
+```java
+package com.observer.pattern;
+
+import java.util.Vector;
+import java.util.Enumeration;
+
+public class ObserverDemoAfter {
+	public static void main(String[] args) {
+		SensorSystem so = new SensorSystem();
+		
+		so.register(new Buzzer());
+		so.register(new Lighting());
+		so.register(new CapCall());
+		
+		so.giveThealarm("대문", 4);
+	}
+}
+
+```
