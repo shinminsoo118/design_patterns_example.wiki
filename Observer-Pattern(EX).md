@@ -74,3 +74,17 @@ public class Buzzer implements AlarmListener{
 }
 
 ```
+```java
+package com.observer.pattern;
+
+public class CapCall implements AlarmListener{
+
+	@Override
+	public void alarm(SensorSystem sensorSystem) {
+		System.out.println(sensorSystem.getLevel() + "만큼 경보발생 경찰에 알린다.");
+		System.out.println(sensorSystem.getAlarmSourceName() + "쪽의 경보장치 볼륨을 최대한 높인다.");
+	}
+
+}
+
+```
