@@ -54,4 +54,7 @@ public class Test {
 
 ```
 
+우리가 최종적으로 쓰고자하는 것은 goodMethod입니다. 인자로 Enumeration을 받고 있지요. 그러나 우리가 가지고 있는 것은 iterator입니다.IteratorToEnumeration 클래스는 Iterator를 받아서 Enumeration으로 변경시켜 줍니다.<br />
+A 와 B의 형태로 가지는 Adapter는 A를 멤버변수로 가지오 B를 구현합니다.
+
 #### 3. Iterator관련 interface
