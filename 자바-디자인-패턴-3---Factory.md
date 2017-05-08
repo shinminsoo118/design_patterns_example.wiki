@@ -73,3 +73,12 @@ public class Dog implements Animal{
 }
 
 ```
+#### 3. 유용성
+
+Animal a1 = AnimalFactory.create("소"); 와 같은 코드에서 a1이 Cow라는 것을 신경쓰지 않겠다는 겁니다.<br />
+정확히 어떤 클래스의 인스턴스인지 신경쓰지 않고 구현할 수 있는 장점이 있습니다.
+
+### 4. JAVA API에 있는 Factory Method
+
+Factory 패턴의 중요한 특징 중 하나는 Factory에서 리턴할 때는 매번 객체를 새로 만들지 않을 수도 있다는 것이다.<br />
+Factory method라고 하면, factory의 인스턴스를 만들어서 쓰는 방식입니다.
